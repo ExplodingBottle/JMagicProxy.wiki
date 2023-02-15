@@ -43,8 +43,20 @@ At the end, it should look like that:\
 7. It will now display details about the digital signature, press _View certificate_.
 8. Go to the _Certification path_ tab, select _Microsoft Root Certificate Authority_ and press _View certificate_.
 9. Go to the _Details_ tab and press _Copy into file..._
-10. From here you can save it where you want, the best is to save it in a Network Share so Windows 2000 can access it. ( I named it msrca.cer )\
-Here is the summary of the certificate extraction steps:
+10. From here you can save it where you want, the best is to save it in a Network Share so Windows 2000 can access it. (I named it msrca.cer)\
+Here is the summary of the certificate extraction steps:\
 ![Certificate Extraction Steps](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/muv3_certexport.png)
-
-
+11. You must gather the extracted certificate and the one coming from the proxy (you can find it in the folder **iexpress_installer**, itself located in the folder **certs** which is at the root of the proxy)
+12. Once you have both of them, you need to put them onto the Windows 2000 machine.
+13. You need to run MMC.
+14. Inside of MMC, do Console and Add/Remove Snap-In
+15. Inside of the window, press Add, choose Certificates and then Add again.
+16. Check Computer account and then leave all the setting as default.\
+![Adding Certificates Snap-In in MMC Console](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/mmc_certs_computer.png)
+17. Once the Snap-In is opened, go to the tree, expand **Certificates (local computer)**, then Trusted Root Certification Authorities.
+18. You can right click on it, and press Import.
+19. Choose one of the certificates, and be sure to leave unchecked **Automatically select certificate store.**\
+![Importing certificate into the Trusted Root Certification Authorities](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/truststore.png)
+20. Once it is done, ensure that your certificate appear.\
+![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/cert_import_success.png)
+21. Repeat the steps from 18 until 20 for the other certificate.
