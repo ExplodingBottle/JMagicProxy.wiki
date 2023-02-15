@@ -30,7 +30,9 @@ At the end, it should look like that:\
 **Under Windows 2000:**
 1. Ensure that the Service Pack 3 is installed. If it is not, you can download it here:\
 [[French SP3]](https://download.microsoft.com/download/win2000platform/sp/sp3/nt5/fr/w2ksp3.exe)\
-[[English SP3]](https://download.microsoft.com/download/win2000platform/sp/sp3/nt5/en-us/w2ksp3.exe)
+[[English SP3]](https://download.microsoft.com/download/win2000platform/sp/sp3/nt5/en-us/w2ksp3.exe)\
+![Windows 2000 SP3 Installation](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/w2k_sp3.png)
 2. Ensure that the Windows Update Client V3.0 is installed. If it is not, you can download it here:\
-[[Windows Update Agent V3.0]](http://go.microsoft.com/fwlink/?linkid=91237)
+[[Windows Update Agent V3.0]](http://go.microsoft.com/fwlink/?linkid=91237)\
+![Windows Update Agent V3.0 Installation](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/w2k_wua30.png)
 3. Go to Internet Options,
