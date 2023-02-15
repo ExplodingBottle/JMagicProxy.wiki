@@ -4,6 +4,12 @@
 
 **Important note: The WUPlugin is contained in every release but is enabled only in the WU release. It will be harder to configure it under a normal release, so if you plan to use the WUPlugin, please use the WU Release instead of the Default Release**
 
+To determine if you are using the Default release or the WU release, here are images for the comparison.\
+Default-Release:\
+![Default Release](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/def_release_arch.png)\
+WU-Release:\
+![Default Release](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/wu_release_arch.png)
+
 ***
 
 **Configuration keys:**\
@@ -75,3 +81,23 @@ Here is the summary of the certificate extraction steps:\
 31. Now create the binary value WinHttpSettings, and paste the content copied earlier.\
 ![Copying content to the system settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/proxy_settings_copied.png)
 32. Once this is done, you need to restart Windows 2000.
+33. You can finally launch the proxy by using the starttool.bat file.\
+![starttool.bat](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/proxy_start.png)
+34. After the proxy is launched, you should have something like that:\
+![starttool.bat](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/proxy_started.png)
+35. You can finally launch Windows Update in Windows 2000. It should work like a charm !
+
+***
+
+_Some screenshots of Windows Update under Windows 2000_
+
+Windows Update is welcoming you, asking you to install the updates !\
+![Windows Update Welcome](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/wu_welcome.png)\
+Windows Update is saying that you must install mandatory updates before updating Windows...\
+![Windows Update Mandatory Updates](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/wu_lastupd.png)\
+Windows Update is saying that updates were detected in background ! This is incredible in 2023 !\
+![Windows Update Tray Icon](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/wu_upd_avail.png)\
+Windows Update lets you choose the different updates from the website.\
+![Windows Update Website](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/wu_web_upd_fnd.png)\
+Windows Update is downloading all the requested updates.\
+![Windows Update Downloading](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/wu_dl_updates.png)\
