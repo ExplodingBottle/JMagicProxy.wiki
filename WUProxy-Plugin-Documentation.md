@@ -54,9 +54,24 @@ Here is the summary of the certificate extraction steps:\
 16. Check Computer account and then leave all the setting as default.\
 ![Adding Certificates Snap-In in MMC Console](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/mmc_certs_computer.png)
 17. Once the Snap-In is opened, go to the tree, expand **Certificates (local computer)**, then Trusted Root Certification Authorities.
-18. You can right click on it, and press Import.
-19. Choose one of the certificates, and be sure to leave unchecked **Automatically select certificate store.**\
+18. You can right click on it, and press Import, choose one of the certificates.
+![Importing certificate, first page](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/inked_import_proxycert.jpg)
+19. Press next, and be sure to leave unchecked **Automatically select certificate store.**\
 ![Importing certificate into the Trusted Root Certification Authorities](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/truststore.png)
 20. Once it is done, ensure that your certificate appear.\
 ![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/cert_import_success.png)
 21. Repeat the steps from 18 until 20 for the other certificate.
+22. You now need to setup proxy settings. Go to the Control Panel and select Internet Settings.
+23. Choose tab Connections and the LAN settings.
+24. Check Use a proxy server.
+25. Go to the Advanced proxy settings, and fill the blanks for HTTP and HTTPS (the port used by the Proxy, if unchanged, is 8087, for the IP, use the IP which hosts the proxy)\
+![Configuring proxy](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/proxy_setup.png)
+26. Don't forget to apply your changes.
+27. Open regedit.
+28. Navigate to HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections and open the binary value called DefaultConnectionSettings. Copy its content.\
+![Copying content of the local account settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/copy_proxy_settings.png)
+29. Now navigate to HKLM\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+30. If not existing, you will have to create the Connections key.
+31. Now create the binary value WinHttpSettings, and paste the content copied earlier.\
+![Copying content to the system settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/proxy_settings_copied.png)
+32. Once this is done, you need to restart Windows 2000.
