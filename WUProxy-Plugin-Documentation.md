@@ -35,4 +35,16 @@ At the end, it should look like that:\
 2. Ensure that the Windows Update Client V3.0 is installed. If it is not, you can download it here:\
 [[Windows Update Agent V3.0]](http://go.microsoft.com/fwlink/?linkid=91237)\
 ![Windows Update Agent V3.0 Installation](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/w2k_wua30.png)
-3. Go to Internet Options,
+3. You must extract the Microsoft Root Certificate Authority. To do this, go download muv3wuredir.cab, which is available here:\
+[[muv3wuredir.cab]](https://fe2.update.microsoft.com/v8/windowsupdate/redir/muv3wuredir.cab)
+4. Right click on it, and go to _Properties_.
+5. Go to the _Digital signatures_ tab.
+6. Select the Microsoft Update SHA-1 Certificate and press _Details_.
+7. It will now display details about the digital signature, press _View certificate_.
+8. Go to the _Certification path_ tab, select _Microsoft Root Certificate Authority_ and press _View certificate_.
+9. Go to the _Details_ tab and press _Copy into file..._
+10. From here you can save it where you want, the best is to save it in a Network Share so Windows 2000 can access it. ( I named it msrca.cer )\
+Here is the summary of the certificate extraction steps:
+![Certificate Extraction Steps](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/muv3_certexport.png)
+
+
