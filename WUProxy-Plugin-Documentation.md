@@ -68,7 +68,7 @@ Here is the summary of the certificate extraction steps:\
 ![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/cert_import_success.png)
 21. Repeat the steps from 18 until 20 for the other certificate.
 22. You now need to setup proxy settings. Go to the Control Panel and select Internet Settings.
-23. Choose tab Connections and the LAN settings.
+23. Choose tab Connections and then LAN settings.
 24. Check Use a proxy server.
 25. Go to the Advanced proxy settings, and fill the blanks for HTTP and HTTPS (the port used by the Proxy, if unchanged, is 8087, for the IP, use the IP which hosts the proxy)\
 ![Configuring proxy](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/proxy_setup.png)
