@@ -37,4 +37,4 @@ At the end, it should look like that:\
 
 **Configuration instructions for different operating systems:**
 
-[Configuration for Windows 2000](WUProxy---Windows-2000)
+[Configuration for Windows 2000](/ExplodingBottle/JMagicProxy/wiki/WUProxy---Windows-2000)
