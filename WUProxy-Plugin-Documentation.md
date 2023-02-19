@@ -21,6 +21,8 @@ In the configuration, one key is used by this plugin.
 **Setup instructions:**\
 _These instructions only applies under the WU-Release. If you chose the Default-Release you have to do configure it correctly first._
 
+**Note: The proxy itself must be installed in your host, not in the machine which needs to have a working Windows Update !**
+
 **Common instructions:**\
 _Because Windows 2000 and Windows XP uses old algorithms, you have to allow Java to use them as they were disabled for security reasons._
 1. Navigate to the folder where your Java runtime is installed (Something like **C:\Program Files\Java\jre1.8.0_xxx**)
