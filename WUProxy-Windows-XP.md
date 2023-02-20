@@ -25,7 +25,9 @@ _Note: I am using Windows POSReady 2009 in evaluation mode, but the steps also w
 13. Check Use a proxy server.
 14. Go to the Advanced proxy settings, and fill the blanks for HTTP and HTTPS (the port used by the Proxy, if unchanged, is 8087, for the IP, use the IP which hosts the proxy)\
 ![Configuring proxy](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/proxy_ie.png)
-15. Don't forget to apply your changes.
+15. Don't forget to apply your changes.\
+**Note: Steps 16-21 are here because they are valid in any cases. If your computer contains proxycfg, prefer using it rather than the registry method.**\
+_With proxycfg, you should only do: `proxycfg -p "http=192.168.0.65:8087 https=192.168.0.65:8087"` (don't forget to replace the IP by the proxy IP)_
 16. Open regedit.
 17. Navigate to HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections and open the binary value called DefaultConnectionSettings. Copy its content.\
 ![Copying content of the local account settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/proxy_reg1.png)
