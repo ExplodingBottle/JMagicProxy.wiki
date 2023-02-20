@@ -34,3 +34,24 @@ _Note: I am using Windows POSReady 2009 in evaluation mode, but the steps also w
 20. Now create the binary value WinHttpSettings, and paste the content copied earlier.\
 ![Copying content to the system settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/proxy_reg2.png)
 21. Once this is done, you need to restart Windows XP.
+
+***
+
+_Some screenshots of Windows Update under Windows POSReady 2009._
+
+Windows Update is saying that you must install some things before. !\
+![Windows Update Updates required](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_requires_update1.png)\
+Windows Update is downloading the required up-to-date components...\
+![Windows Update Updating](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_updating.png)\
+Windows Update is welcoming you !\
+![Windows Update Welcome](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_welcome.png)\
+Windows Update is searching for some updates...\
+![Windows Update searching for updates](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_searching_updates.png)\
+Windows Update has found updates !\
+![Windows Update Updates Found](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_found_updates.png)\
+Windows Update has found hardware updates !\
+![Windows Update Hardware Updates Found](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_hardware.png)\
+Windows Update is downloading found updates...\
+![Windows Update downloading](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_downloading_updates.png)\
+Windows Update has installed updates and is waiting for you to reboot.\
+![Windows Update must reboot your computer](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_prereboot.png)\
