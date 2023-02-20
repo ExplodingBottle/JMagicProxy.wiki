@@ -1,8 +1,36 @@
-**Configuring Windows 2000 for the use of WUProxy**
+**Configuring Windows XP for the use of WUProxy**
 
 ***
 
-_Note: I am using Windows POSReady 2009 in evaluation mode, but the steps also works under Windows XP or Windows Server 2003_
+_Note: I am using Windows POSReady 2009 in evaluation mode, but the steps also works under Windows XP or Windows Server 2003._
 
 1. You can install the Windows Update Client V3.0 if your current client is too old. You can download it here:\
-[[Windows Update Agent V3.0]](http://go.microsoft.com/fwlink/?linkid=91237)
+[[Windows Update Agent V3.0]](http://go.microsoft.com/fwlink/?linkid=91237)\
+![Windows Update Agent V3.0 Installation](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuagent_setup.png)
+2. Gather the certificate of the proxy which can be found in the folder **iexpress_installer**, itself located in the folder **certs** which is at the root of the proxy.
+3. You need to run MMC.
+4. Inside of MMC, do Console and Add/Remove Snap-In
+5. Inside of the window, press Add, choose Certificates and then Add again.
+6. Check Computer account and then leave all the setting as default.\
+![Adding Certificates Snap-In in MMC Console](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/mmc_certs.png)
+7. Once the Snap-In is opened, go to the tree, expand **Certificates (local computer)**, then Trusted Root Certification Authorities.
+8. You can right click on it, and press Import, choose one of the certificates.
+![Importing certificate, first page](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/mmc_certs_import1.png)
+9. Press next, and be sure to leave unchecked **Automatically select certificate store.**\
+![Importing certificate into the Trusted Root Certification Authorities](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/mmc_certs_import2.png)
+10. Once it is done, ensure that your certificate appear.\
+![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/mmc_certs_import_end.png)
+11. You now need to setup proxy settings. Go to the Control Panel and select Internet Settings.
+12. Choose tab Connections and then LAN settings.
+13. Check Use a proxy server.
+14. Go to the Advanced proxy settings, and fill the blanks for HTTP and HTTPS (the port used by the Proxy, if unchanged, is 8087, for the IP, use the IP which hosts the proxy)\
+![Configuring proxy](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/proxy_ie.png)
+15. Don't forget to apply your changes.
+16. Open regedit.
+17. Navigate to HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Connections and open the binary value called DefaultConnectionSettings. Copy its content.\
+![Copying content of the local account settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/proxy_reg1.png)
+18. Now navigate to HKLM\Software\Microsoft\Windows\CurrentVersion\Internet Settings
+19. If not existing, you will have to create the Connections key.
+20. Now create the binary value WinHttpSettings, and paste the content copied earlier.\
+![Copying content to the system settings](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/proxy_reg2.png)
+21. Once this is done, you need to restart Windows XP.
