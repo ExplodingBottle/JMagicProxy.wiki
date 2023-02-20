@@ -20,7 +20,7 @@ _Note: I am using Windows POSReady 2009 in evaluation mode, but the steps also w
 ![Importing certificate into the Trusted Root Certification Authorities](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/mmc_certs_import2.png)
 10. Once it is done, ensure that your certificate appear.\
 ![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/mmc_certs_import_end.png)
-11. You now need to setup proxy settings. Go to the Control Panel and select Internet Settings.
+11. You now need to setup proxy settings. Open Internet Explorer, go to Tools and Internet Options.
 12. Choose tab Connections and then LAN settings.
 13. Check Use a proxy server.
 14. Go to the Advanced proxy settings, and fill the blanks for HTTP and HTTPS (the port used by the Proxy, if unchanged, is 8087, for the IP, use the IP which hosts the proxy)\
