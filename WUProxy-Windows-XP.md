@@ -56,4 +56,4 @@ Windows Update has found hardware updates !\
 Windows Update is downloading found updates...\
 ![Windows Update downloading](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_downloading_updates.png)\
 Windows Update has installed updates and is waiting for you to reboot.\
-![Windows Update must reboot your computer](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_prereboot.png)\
+![Windows Update must reboot your computer](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_prereboot.png)
