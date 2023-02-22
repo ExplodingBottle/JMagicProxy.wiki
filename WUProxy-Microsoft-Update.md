@@ -2,4 +2,4 @@
 
 ***
 
-_WARNING: This manipulation doesn't works under Windows 2000 !_
+_WARNING: This manipulation doesn't work under Windows 2000 !_
