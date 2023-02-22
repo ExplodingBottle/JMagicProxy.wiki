@@ -5,7 +5,7 @@
 _Note: I am using Windows POSReady 2009 in evaluation mode, but the steps also works under Windows XP or Windows Server 2003._
 
 1. You can install the Windows Update Client V3.0 if your current client is too old. You can download it here:\
-[[Windows Update Agent V3.0]](http://go.microsoft.com/fwlink/?linkid=91237)\
+[[Windows Update Agent V3.0]](http://download.windowsupdate.com/windowsupdate/redist/standalone/7.4.7600.226/windowsupdateagent30-x86.exe)\
 ![Windows Update Agent V3.0 Installation](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuagent_setup.png)
 2. Gather the certificate of the proxy which can be found in the folder **iexpress_installer**, itself located in the folder **certs** which is at the root of the proxy.
 3. You need to run MMC.
