@@ -41,3 +41,6 @@ At the end, it should look like that:\
 
 [Configuration for Windows 2000](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Windows-2000)\
 [Configuration for Windows XP](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Windows-XP)
+
+You can also configure your operating system to work with Microsoft Update:\
+[Configuration for Microsoft Update](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Microsoft-Update)
