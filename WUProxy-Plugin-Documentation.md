@@ -21,7 +21,7 @@ In the configuration, one key is used by this plugin.
 **Setup instructions:**\
 _These instructions only applies under the WU-Release. If you chose the Default-Release you have to do configure it correctly first._
 
-**Note: The proxy itself must be installed in your host, not in the machine which needs to have a working Windows Update !**
+**Note: The proxy itself must be installed in your host, not in the machine which needs to have a working Windows Update ! The machine on which JMagicProxy is set up must have a decent HTTPS support to access Windows Update servers.**
 
 **Common instructions:**\
 _Because Windows 2000 and Windows XP uses old algorithms, you have to allow Java to use them as they were disabled for security reasons._
