@@ -26,7 +26,8 @@ _These instructions only applies under the WU-Release. If you chose the Default-
 **Configuration instructions for different operating systems:**
 
 [Configuration for Windows 2000](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Windows-2000)\
-[Configuration for Windows XP](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Windows-XP)
+[Configuration for Windows XP](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Windows-XP)\
+[Configuration for Windows Vista](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Windows-Vista)
 
 You can also configure your operating system to work with Microsoft Update:\
 [Configuration for Microsoft Update](/ExplodingBottle/JMagicProxy/wiki/WUProxy-Microsoft-Update)
