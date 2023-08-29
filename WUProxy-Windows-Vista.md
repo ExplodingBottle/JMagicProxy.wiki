@@ -1,1 +1,19 @@
-Stub.
+**Configuring Windows Vista for the use of WUProxy**
+
+***
+
+_Note: You don't need to install the latest Windows Update agent, it will automatically be installed._
+
+1. Gather the certificate of the proxy which can be found in the folder **iexpress_installer**, itself located in the folder **certs** which is at the root of the proxy. **NOTE: You can jump to step 10 if you plan instead to use wupdcerts_installer.exe.**
+2. You need to run MMC.
+3. Inside of MMC, do Console and Add/Remove Snap-In
+4. Select Certificates and press Add.
+5. Check Computer account and then leave all the setting as default.\
+![Adding Certificates Snap-In in MMC Console](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/mmc_certif.png)
+6. Once the Snap-In is opened, go to the tree, expand **Certificates (local computer)**, then Trusted Root Certification Authorities.
+7. You can right click on it, and press Import, choose one of the certificates.
+![Importing certificate, first page](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/mmc_cimport.png)
+8. Press next, and be sure to leave unchecked **Automatically select certificate store.**\
+![Importing certificate into the Trusted Root Certification Authorities](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/mmc_cimport2.png)
+9. Once it is done, ensure that your certificate appear.\
+![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/mmc_cimported.png)
