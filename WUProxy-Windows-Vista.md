@@ -27,3 +27,17 @@ _Note: You don't need to install the latest Windows Update agent, it will automa
 `netsh winhttp set proxy proxy-server="http=192.168.0.65:8087;https=192.168.0.65:8087"`\
 ![Configuring proxy (netsh)](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/netsh_proxy.png)
 16. Once this is done, you can restart your computer.
+
+***
+
+_Some screenshots of Windows Update under Windows Vista._
+Windows Update is saying that you haven't searched for updates yet !\
+![Windows Update need to search !](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/willsearch.png)\
+Windows Update is searching for updates !\
+![Windows Update is searching...](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/searching.png)\
+Windows Update Agent is now up-to-date !\
+![Windows Update Agent up-to-date](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/autoupdate_done.png)\
+Windows Update has found a lot of updates !\
+![Windows Update - Updates Found !](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/updfound.png)\
+Windows Update is downloading updates...\
+![Windows Update is downloading updates](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/wudl.png)
