@@ -17,3 +17,13 @@ _Note: You don't need to install the latest Windows Update agent, it will automa
 ![Importing certificate into the Trusted Root Certification Authorities](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/mmc_cimport2.png)
 9. Once it is done, ensure that your certificate appear.\
 ![Certificate appearing](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/mmc_cimported.png)
+10. You now need to setup proxy settings. Open Internet Explorer, go to Tools and Internet Options.
+11. Choose tab Connections and then LAN settings.
+12. Check Use a proxy server.
+13. Go to the Advanced proxy settings, and fill the blanks for HTTP and HTTPS (the port used by the Proxy, if unchanged, is 8087, for the IP, use the IP which hosts the proxy)\
+![Configuring proxy](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/proxy_ie.png)
+14. Don't forget to apply your changes.
+15. In an administrator command prompt, run the following (don't forget to change the IP):
+`netsh winhttp set proxy proxy-server="http=192.168.0.65:8087;https=192.168.0.65:8087"`\
+![Configuring proxy (netsh)](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/vista/netsh_proxy.png)
+16. Once this is done, you can restart your computer.
