@@ -29,3 +29,13 @@ This error is caused because a file or a HTTPS connection uses a certificate tha
 > 3. Once it is done uninstalling, when you will exit it will probably ask you to restart. If it does, it means that you have most likely fixed the issue.\
 > ![Windows Update asking for a restart](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/troubleshooting/0x800B0001/vista_restart.png)
 > ## After the restart, if you search for updates, it should tell that it will update the agent. If it does, you have fixed the issue, if it does not, please submit an issue [here](https://github.com/ExplodingBottle/JMagicProxy/issues).
+
+> ### Instructions for Windows XP and earlier.
+> 1. Download the agent version for your machine.
+> > [[Windows Update Agent V3.0 - Windows XP]](http://download.windowsupdate.com/windowsupdate/redist/standalone/7.4.7600.226/windowsupdateagent30-x86.exe)\
+> > [[Windows Update Agent V3.0 (X64) - Windows XP]](http://download.windowsupdate.com/windowsupdate/redist/standalone/7.4.7600.226/windowsupdateagent30-x64.exe)\
+> > [[Windows Update Agent V3.0 (IA64) - Windows XP]](http://download.windowsupdate.com/windowsupdate/redist/standalone/7.4.7600.226/windowsupdateagent30-ia64.exe)
+> 2. Run it with the /wuforce command.\
+> ![Forcibly downgrading the Windows Update Agent](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/troubleshooting/0x800B0001/xp_wuforce.png)\
+> ![Windows Update Agent downgraded](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/troubleshooting/0x800B0001/wuforce_done.png)
+> ## Check if you can search for updates. If you can, you have fixed the issue, else please submit an issue [here](https://github.com/ExplodingBottle/JMagicProxy/issues).
