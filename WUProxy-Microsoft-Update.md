@@ -1,9 +1,21 @@
-**Configuring Microsoft Update to work under Windows XP**
+_WARNING: This manipulation doesn't work under Windows 2000 !_\
+This page explains how to enable Microsoft Update.
+
+**Configuring Microsoft Update to work under Windows Vista**
 
 ***
 
-_WARNING: This manipulation doesn't work under Windows 2000 !_\
-This page explains how to enable Microsoft Update.
+Windows Vista is the easiest Windows version you can have to configure Microsoft Update.\
+You only need to go to Windows Update, open the Microsoft Update link, and Accept the Terms of Service.
+
+![Step 1](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/mu_vista/control_panel.png)\
+![Step 2](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/mu_vista/muweb.png)\
+![Step 3](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/mu_vista/ctrl_musearch.png)\
+![Updates Found](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/mu_vista/mufound.png)
+
+**Configuring Microsoft Update to work under Windows XP**
+
+***
 
 1. Go find the tool _mu_optin.vbs_ at the root of your proxy (tool only available in the WU-Release). Place it on the target machine.
 2. On the target machine, ensure that automatic updates are enabled else you won't be able to use wuauclt.\
