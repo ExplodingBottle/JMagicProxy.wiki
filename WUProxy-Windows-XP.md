@@ -43,7 +43,7 @@ _With proxycfg, you should only do: `proxycfg -p "http=192.168.0.65:8087 https=1
 
 _Some screenshots of Windows Update under Windows POSReady 2009._
 
-Windows Update is saying that you must install some things before. !\
+Windows Update is saying that you must install some things before!\
 ![Windows Update Updates required](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_requires_update1.png)\
 Windows Update is downloading the required up-to-date components...\
 ![Windows Update Updating](https://raw.githubusercontent.com/ExplodingBottle/JMagicProxy/master/wiki_images/xp/wuweb_updating.png)\
